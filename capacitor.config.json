@@ -1,0 +1,9 @@
+{
+  "appId": "com.techcorner.galaxyforge",
+  "appName": "Galaxy Forge",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "android": {
+    "allowMixedContent": true
+  }
+}
