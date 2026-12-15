@@ -1,6 +1,6 @@
 {
   "name": "galaxy-forge",
-  "version": "1.7.4",
+  "version": "1.8.4",
   "private": true,
   "dependencies": {
     "@capacitor/core": "^6.1.2",
